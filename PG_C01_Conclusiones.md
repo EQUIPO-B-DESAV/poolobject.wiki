@@ -1,6 +1,6 @@
 ## ¿Se ha realizado trabajo en equipo?
 
-Commits realizados por el equipo: https://github.com/EQUIPO-B-DESAV/poolobject/commits
+Commits realizados en el repositorio para comprobar el trabajo en equipo: https://github.com/EQUIPO-B-DESAV/poolobject/commits
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
