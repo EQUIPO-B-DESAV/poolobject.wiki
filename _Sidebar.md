@@ -2,7 +2,7 @@
 * [Objetivos y requisitos](https://github.com/clopezno/poolobject/wiki/PG_C01_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/clopezno/poolobject/wiki/PG_C01_Enunciado)
 * Resultados obtenidos por los estudiantes
-    * [Respuesta a preguntas con evidencias cuantitativas](https://github.com/clopezno/poolobject/wiki/PG_C01_Conclusiones)
+    * [Respuesta a preguntas con evidencias cuantitativas](https://github.com/EQUIPO-B-DESAV/poolobject/wiki/PG_C01_Conclusiones)
    
 ### PG_C02 Caracterización de aplicaciones de código con Formato ISO 9126
 * [Objetivos y requisitos](https://github.com/clopezno/poolobject/wiki/PG_C02_Objetivos-y-requisitos)
