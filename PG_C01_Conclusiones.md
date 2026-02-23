@@ -1,6 +1,6 @@
 ## ¿Se ha realizado trabajo en equipo?
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+Commits realizados por el equipo: https://github.com/EQUIPO-B-DESAV/poolobject/commits
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
