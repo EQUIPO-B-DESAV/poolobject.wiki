@@ -4,7 +4,7 @@ Commits realizados en el repositorio para comprobar el trabajo en equipo: https:
 
 ## ¿Tiene calidad el conjunto de pruebas disponibles?
 
-Se tiene que justificar con evidencias cuantitativas con referencias al  repositorio
+Informe Codecov que prueba este punto: https://app.codecov.io/gh/EQUIPO-B-DESAV/poolobject
 
 ## ¿Cuál es el esfuerzo invertido en realizar la actividad? 
 
