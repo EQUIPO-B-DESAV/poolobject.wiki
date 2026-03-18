@@ -1,47 +1,49 @@
 
-| Nombre medida 1      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Lenguaje de programación sobre los que trabajan | Definición |
+| :--- | :--- |
+| Propósito | Identificar los lenguajes soportados por la herramienta. |
+| Método de aplicación | Revisión de características técnicas. |
+| Medición fórmula | Conteo total de lenguajes compatibles. |
+| Interpretación | A mayor cantidad, mayor versatilidad de la herramienta. |
+| Tipo escala | Nominal. |
+| Tipo medida | Directa. |
+| Fuente de medición | Documentación oficial de la herramienta. |
 
+<br>
 
+| Integración con repositorios de gestión de proyectos | Definición |
+| :--- | :--- |
+| Propósito | Verificar conectividad con plataformas como Github o Gitlab. |
+| Método de aplicación | Revisión de conectores y plugins disponibles. |
+| Medición fórmula | Variable binaria (Sí/No) por plataforma. |
+| Interpretación | Su presencia permite automatizar el ciclo de vida del código. |
+| Tipo escala | Binaria. |
+| Tipo medida | Directa. |
+| Fuente de medición | Panel de integraciones o manual de usuario. |
 
-| Nombre medida 2      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+<br>
 
+| Herramienta independiente o servicio cloud | Definición |
+| :--- | :--- |
+| Propósito | Determinar el modelo de despliegue y alojamiento. |
+| Método de aplicación | Análisis de requisitos de instalación. |
+| Medición fórmula | Clasificación categórica (Local, Cloud o Híbrido). |
+| Interpretación | Define el nivel de privacidad de datos y requerimientos de servidor. |
+| Tipo escala | Nominal. |
+| Tipo medida | Directa. |
+| Fuente de medición | Sitio web del proveedor. |
 
-| Nombre medida 3      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+<br>
 
-
-| Nombre medida 4      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Número de métricas de código que calcula | Definición |
+| :--- | :--- |
+| Propósito | Evaluar el alcance del análisis de calidad de software. |
+| Método de aplicación | Conteo de indicadores en el tablero de resultados. |
+| Medición fórmula | Sumatoria de métricas individuales disponibles. |
+| Interpretación | Un número mayor implica una auditoría de código más completa. |
+| Tipo escala | Absoluta. |
+| Tipo medida | Directa. |
+| Fuente de medición | Interfaz de la herramienta o especificaciones técnicas. |
 
 
 | Nombre medida 5      | 						  |
