@@ -45,37 +45,47 @@
 | Tipo medida | Directa. |
 | Fuente de medición | Interfaz de la herramienta o especificaciones técnicas. |
 
+| Número de características | Definición | 
+|----------------------|--------------------------| 
+| Propósito | Determinar cuántas dimensiones de calidad del software analiza la herramienta (por ejemplo: Reliability, Security, Maintainability).| | Método de aplicación | Revisión de la documentación y del panel de resultados de la herramienta | 
+| Medición fórmula | Conteo total de características de calidad evaluadas |
+| Interpretación | Cuantas más características evalúe la herramienta, más completo será el análisis de calidad del código. | 
+| Tipo escala | Nominal | 
+| Tipo medida | Directa | 
+| Fuente de medición | Documentación oficial o panel de métricas de la herramienta |
 
-| Nombre medida 5      | 						  |
+
+| Configuración de reglas o heurísticas de calidad | Definición |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Evaluar si la herramienta permite configurar reglas o criterios de análisis del código. |
+| Método de aplicación | Revisión de las opciones de configuración en el panel de administración o en la documentación de la herramienta. |
+| Medición fórmula     | Variable binaria (Sí/No). |
+| Interpretación       | Si permite configurar reglas, la herramienta ofrece mayor flexibilidad para adaptar el análisis a diferentes estándares o proyectos. |
+| Tipo escala          | Nominal |
+| Tipo medida          | Directa |
+| Fuente de medición   | Interfaz de configuración o documentación oficial de la herramienta |
 
 
-| Nombre medida 6      | 						  |
+| Exportación de resultados | Definición |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Verificar si los resultados del análisis pueden exportarse para su uso en informes o integración con otras herramientas. |
+| Método de aplicación | Revisión de las opciones de exportación disponibles en la interfaz o en la documentación de la herramienta. |
+| Medición fórmula     | Conteo del número de formatos de exportación disponibles (CSV, HTML, XML, etc.). |
+| Interpretación       | Cuantos más formatos de exportación existan, mayor será la capacidad de integración con otros sistemas y herramientas. |
+| Tipo escala          | Nominal |
+| Tipo medida          | Directa |
+| Fuente de medición   | Documentación oficial o menú de exportación de la herramienta |
 
-| Nombre medida 7     | 						  |
+
+| Número de indicadores gráficos | Definición |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Determinar la cantidad de indicadores visuales que la herramienta utiliza para representar métricas de calidad del código. |
+| Método de aplicación | Revisión del panel de control o dashboard de la herramienta. |
+| Medición fórmula     | Conteo total de indicadores gráficos disponibles (gráficas, diagramas, paneles, etc.). |
+| Interpretación       | Un mayor número de indicadores facilita la comprensión visual del estado de calidad del software. |
+| Tipo escala          | Nominal |
+| Tipo medida          | Directa |
+| Fuente de medición   | Interfaz gráfica o documentación oficial de la herramienta |
 
 | Analiza la deuda técnica (sí/no) | Definición |
 |----------------------|-----------------------------------|
