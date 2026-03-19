@@ -3,7 +3,7 @@
 
 |                            | Codacy | Code Climate | SonarQube |
 |----------------------------|--------|--------------|-----------|
-| Lenguaje de programación sobre los que trabajan             | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) |              | [45](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
+| Lenguaje de programación sobre los que trabajan             | [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/) | [454](https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml)             | [45](https://docs.sonarsource.com/sonarqube-server/10.8/analyzing-source-code/languages/overview/) |
 | Integración con repositorios de gestión de proyectos        | [Y](https://docs.codacy.com/faq/general/which-platforms-and-technologies-does-codacy-support/) |              | [Y](https://docs.sonarsource.com/sonarqube-server/10.8/devops-platform-integration/github-integration/introduction/) |
 | Herramienta independiente o servicio cloud                  | [Hibrido](https://docs.codacy.com/) |              | [Híbrido](https://docs.sonarsource.com/sonarqube-server/10.8/setup-and-upgrade/install-the-server/) |
 | Número de métricas de código que calcula                    | [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/) |              | [7](https://docs.sonarsource.com/sonarqube-cloud/improving/main-branch-analysis/) |
