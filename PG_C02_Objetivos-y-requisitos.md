@@ -12,7 +12,6 @@
 
 ## Aplicaciones de análisis estático de código
 * Codacy https://app.codacy.com/
-* Codebeat https://codebeat.co/
 * Code Climate https://codeclimate.com/
 * Sonar Qube https://www.sonarqube.org/ 
 
