@@ -12,6 +12,6 @@
 | Número de indicadores gráficos                              | [7](https://docs.codacy.com/repositories/repository-dashboard/) |   No definido           | [6](https://docs.sonarsource.com/sonarqube-server/8.9/user-guide/visualizations) |
 | Analiza la deuda técnica (sí/no)                            | [Y](https://blog.codacy.com/technical-debt) |      [Y](https://docs.qlty.sh/cloud/maintainability/metrics#technical-debt)        | [Y](https://www.sonarsource.com/resources/library/technical-debt/#sonar-and-technical-debt) |
 | Gestiona las revisiones manuales y falsos positivos (sí/no) | [Y](https://docs.codacy.com/repositories/issues/#ignoring-and-managing-issues) | [Y](https://docs.qlty.sh/cloud/security/implementing#a-note-about-false-positives)             | [Y](https://docs.sonarsource.com/sonarqube-cloud/managing-your-projects/issues/introduction/) |
-| Tipo de licencia de la aplicación                           | [Apache 2.0](https://github.com/codacy/docs/blob/master/LICENSE) |              | [LGPLv3](https://www.sonarsource.com/license/) |
+| Tipo de licencia de la aplicación                           | [Apache 2.0](https://github.com/codacy/docs/blob/master/LICENSE) |   [Business Source License 1.1](https://github.com/qltysh/qlty/blob/main/LICENSE.md)           | [LGPLv3](https://www.sonarsource.com/license/) |
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo.
