@@ -7,7 +7,15 @@ A nivel de clase, nos encontramos con clases de unas 309 líneas cada una (TLOC)
 
 En conclusión, parece que jMonkeyEngine tiene clases que pueden llegar a ser muy grandes, pero siempre muy acopladas, y además internamente bien estructuradas, con métodos pequeños y simples y herencia contenida.
 
-# Conclusiones intervalos de medidas y valores anómalos 2
+# Conclusiones intervalos de medidas y valores anómalos Java Snake
+
+Es el proyecto más corto de los tres. El TLLOC por paquete no presenta gran disparidad, lo cual indica una modularización bastante uniforme y sencilla.
+
+A nivel de método, tiene una complejidad McCabe muy baja, lo que indica que los métodos son bastante simples. Además el TLOC de aproximadamente 3-7 líneas por método, lo cual refleja una implementación clara, con responsabilidades muy acotadas y fácil de mantener.
+
+A nivel de clase, nos encontramos con clases de tamaño reducido, con un TLOC aproximado de 2-5 líneas por clase, y una cantidad de entre 2-5 métodos por cada una (WMC). Hay una herencia prácticamente inexistente (DIT 0-1), y sin clases hijas (NOC 0). El acoplamiento es bajo (CBO 1-2), sin acoplamiento in/out apreciable (CBOI 0). El número de métodos potencialmente ejecutados es bajo (RFC 2-6), lo cual indica que las clases tienen responsabilidades limitadas y bien definidas. Además, los rangos de NM / NPM / NLM / NLPM y atributos son muy reducidos y homogéneos, lo que refleja un diseño consistente entre clases.
+
+En conclusión, el proyecto Snake presenta clases pequeñas, poco acopladas y con métodos muy simples, lo que facilita su comprensión y mantenimiento. No se observan valores anómalos ni clases excesivamente complejas, aunque el diseño es bastante básico y con escaso uso de herencia o estructuras más avanzadas.
 
 # Conclusiones intervalos de medidas y valores anómalos 3
 
