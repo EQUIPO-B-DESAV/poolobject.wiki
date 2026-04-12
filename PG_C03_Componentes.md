@@ -5,7 +5,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre | Descripción del componente/aplicación | TLOC totales |
 |----------------------|------------------------------------------------------|--------------|
 | Lucía MA |[jMonkeyEngine](https://github.com/jMonkeyEngine/jmonkeyengine) Es un motor de juego en java. | 1.726.366 |
-| Sandro MR | | |
+| Sandro MR | Juego de Snake hecho en java | 7248 |
 | Rodrigo SD | | |
 |----------------------|------------------------------------------------------|--------------|
 |                      | Suma total de TLOC                                  | |
