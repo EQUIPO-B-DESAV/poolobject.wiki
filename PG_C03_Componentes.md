@@ -6,9 +6,9 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 |----------------------|------------------------------------------------------|--------------|
 | Lucía MA |[jMonkeyEngine](https://github.com/jMonkeyEngine/jmonkeyengine) Es un motor de juego en java. | 1.726.366 |
 | Sandro MR | Juego de Snake hecho en java | 7248 |
-| Rodrigo SD | Juego roguelike en Java | 216944 |
+| Rodrigo SD | Juego roguelike en Java | 1.303.126 |
 |----------------------|------------------------------------------------------|--------------|
-|                      | Suma total de TLOC                                  | 530190 |
+|                      | Suma total de TLOC                                  | 3.036.740 |
 
 
 
