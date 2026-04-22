@@ -1,43 +1,56 @@
-### Paquetes con defectos
+# Paquetes con defectos
 
-### Paquete principal – game
+## Paquete principal – game
 
-Este paquete concentra la mayor parte de la lógica del juego, incluyendo la gestión del bucle principal, actualización de entidades y renderizado. Esta concentración de responsabilidades sugiere un diseño con baja cohesión y alto acoplamiento, ya que diferentes funcionalidades del sistema están agrupadas en un mismo módulo.
+El sistema tiene una estructura con 59 clases y un volumen considerable de métodos (410), lo que indica una complejidad moderada del sistema.
 
-Además, la presencia de múltiples responsabilidades dentro del mismo paquete dificulta la mantenibilidad del sistema, ya que cualquier cambio en una parte del juego puede afectar a otras funcionalidades relacionadas.
+A partir del análisis con InCode, podemos ver que los defectos se distribuyen entre varias clases del sistema, destacando especialmente aquellas relacionadas con la gestión de entidades, renderizado y control del juego.
 
-### Clases con defectos
+La distribución de defectos sugiere la existencia de acoplamiento entre componentes y posibles problemas de cohesión, especialmente en las clases más centrales del sistema.
 
-### Game.java – posible God Class
+## Clases con defectos
 
-La clase Game actúa como núcleo del sistema, encargándose del control del bucle principal, actualización del estado del juego y renderizado. Esta acumulación de responsabilidades indica una posible violación del principio de responsabilidad única, característica típica de una God Class.
+### Button – alta concentración de defectos
 
-Este diseño puede dificultar la extensibilidad y reutilización del código, ya que cualquier modificación en la lógica del juego puede requerir cambios en esta clase central.
+La clase Button presenta la mayor severidad acumulada (21), lo que indica que contiene múltiples defectos detectados por InCode. Esto sugiere una posible acumulación de responsabilidades o problemas de diseño interno.
 
-### Handler.java – mezcla de responsabilidades
+### Camera – posible mala distribución de responsabilidades
 
-La clase Handler gestiona colecciones de objetos del juego y su actualización, lo que puede indicar una mezcla de responsabilidades entre almacenamiento, lógica de negocio y control de flujo.
+La clase Camera presenta una severidad acumulada elevada (14), lo que indica la posible presencia de defectos relacionados con acoplamiento o uso excesivo de datos externos.
 
-Este tipo de diseño puede derivar en problemas de mantenimiento, especialmente si la clase continúa creciendo en complejidad.
+### Entity y GameObject – diseño base con problemas
 
-### Clases de entidades (por ejemplo Player.java, Enemy.java) – posible duplicación
+Las clases Entity y GameObject, que actúan como base para otras entidades del sistema, presentan defectos detectados. Esto es especialmente relevante, ya que los problemas en clases base pueden propagarse al resto del sistema.
 
-Las clases que representan entidades del juego comparten estructuras y comportamientos similares. Esto puede dar lugar a duplicación de código si no se reutilizan correctamente mediante herencia o composición.
+### MenuState – lógica de control
 
-La duplicación aumenta el coste de mantenimiento, ya que cualquier cambio debe replicarse en múltiples clases.
+La clase MenuState presenta defectos asociados a la gestión de estados del sistema, lo que puede indicar problemas en la separación de responsabilidades entre lógica de control y representación.
 
-### Métodos con defectos
+### Clases adicionales
 
-### Métodos de actualización (tick()) – posible Feature Envy
+Otras clases como HoleBlock, Save, SpriteSheet, TileManager y TileMapObj también presentan defectos, aunque con menor severidad, lo que indica que los problemas están distribuidos a lo largo del sistema.
 
-Algunos métodos de actualización acceden intensivamente a datos de otras clases (como el Handler o el estado global del juego), lo que sugiere una posible presencia de Feature Envy, donde un método depende más de otras clases que de la suya propia.
+## Métodos con defectos
 
-### Métodos de renderizado (render()) – alta complejidad
+### Data Clumps
 
-Los métodos encargados del renderizado pueden contener múltiples condiciones y operaciones gráficas, lo que incrementa su complejidad ciclomática. Esto dificulta su comprensión y mantenimiento.
+Se detectan 7 instancias de Data Clumps, lo que indica la repetición de grupos de parámetros en distintos métodos. Este defecto sugiere que ciertos datos deberían agruparse en estructuras más cohesivas.
 
-### Métodos con parámetros repetidos – Data Clumps
+### Feature Envy
 
-Se observa la posible repetición de grupos de parámetros relacionados (por ejemplo coordenadas, dimensiones o estados), lo que puede indicar la presencia de Data Clumps.
+Se identifican 2 casos de Feature Envy, donde métodos acceden más a datos de otras clases que a los propios. Esto indica una posible mala asignación de responsabilidades entre clases.
 
-Este defecto sugiere que dichos parámetros deberían agruparse en una estructura común para mejorar la claridad y reutilización del código.
+### External Duplication
+
+Se detectan 2 casos de duplicación externa, lo que indica la existencia de código similar en distintas clases. Esto dificulta el mantenimiento y aumenta el riesgo de inconsistencias.
+
+### Defectos de diseño a nivel de clase
+
+El análisis también identifica defectos estructurales relevantes:
+
+Data Class (5 instancias)
+Indica la existencia de clases con datos pero poca lógica, lo que sugiere un diseño poco orientado a objetos.
+God Class (3 instancias)
+Señala clases con demasiadas responsabilidades, dificultando su mantenimiento.
+Tradition Breaker (2 instancias)
+Indica posibles problemas en la jerarquía de herencia y uso inadecuado de clases base.
