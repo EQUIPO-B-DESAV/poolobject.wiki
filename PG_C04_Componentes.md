@@ -44,7 +44,7 @@ Se identifican 2 casos de Feature Envy, donde métodos acceden más a datos de o
 
 Se detectan 2 casos de duplicación externa, lo que indica la existencia de código similar en distintas clases. Esto dificulta el mantenimiento y aumenta el riesgo de inconsistencias.
 
-### Defectos de diseño a nivel de clase
+## Defectos de diseño a nivel de clase
 
 El análisis también identifica defectos estructurales relevantes:
 
