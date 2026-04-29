@@ -12,12 +12,8 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| Paquete con alta concentración de defectos | Subsistema | ui | - | Alta severidad acumulada (Button = 21) | InCode |
+| Paquete con mezcla de responsabilidades | Subsistema | states | - | Múltiples clases de control de estado | InCode |
                          
 ### Clases con defectos
 
